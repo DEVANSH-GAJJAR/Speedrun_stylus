@@ -41,7 +41,7 @@ sol_storage! {
 #[public]
 impl Counter {
     /// Gets the number from storage.
-    pub fn number(&self) -> U256 {
+    pub fn number_devansh(&self) -> U256 {
         self.number.get()
     }
 
